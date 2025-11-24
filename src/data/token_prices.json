@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "last_updated": "2025-07-01",
+    "provider": "KPLC (Sample Data)"
+  },
+  "pricing_tiers": [
+    {
+      "name": "Lifeline (0-30 Units)",
+      "rate": 12.00,
+      "forex_charge": 1.50,
+      "fuel_charge": 2.00,
+      "inflation_adj": 0.50,
+      "epra_levy": 0.05,
+      "rep_levy": 0.03,
+      "vat": 16.0
+    },
+    {
+      "name": "Ordinary (31-100 Units)",
+      "rate": 16.50,
+      "forex_charge": 1.50,
+      "fuel_charge": 2.00,
+      "inflation_adj": 0.50,
+      "epra_levy": 0.05,
+      "rep_levy": 0.03,
+      "vat": 16.0
+    }
+  ]
+}

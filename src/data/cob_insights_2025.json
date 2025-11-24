@@ -1,0 +1,17 @@
+[
+  {
+    "county_name": "SAMPLE COUNTY 001",
+    "red_flags": [
+      {
+        "title": "High Wage Bill Alert",
+        "description": "The wage bill has exceeded the recommended 35% of revenue threshold.",
+        "severity": "high"
+      },
+      {
+        "title": "Stalled Projects",
+        "description": "Example description of a stalled market project.",
+        "severity": "medium"
+      }
+    ]
+  }
+]

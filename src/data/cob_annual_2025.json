@@ -1,0 +1,32 @@
+[
+  {
+    "county_name": "SAMPLE COUNTY 001",
+    "total_budget": 10000000000,
+    "total_revenue": 8000000000,
+    "exchequer_issues": 7500000000,
+    "expenditure": {
+      "recurrent": 6000000000,
+      "development": 1500000000
+    },
+    "wage_bill": {
+      "amount": 4000000000,
+      "percent_of_revenue": 50.0
+    },
+    "pending_bills": 500000000
+  },
+  {
+    "county_name": "SAMPLE COUNTY 002",
+    "total_budget": 12000000000,
+    "total_revenue": 9000000000,
+    "exchequer_issues": 8500000000,
+    "expenditure": {
+      "recurrent": 7000000000,
+      "development": 1000000000
+    },
+    "wage_bill": {
+      "amount": 3000000000,
+      "percent_of_revenue": 33.0
+    },
+    "pending_bills": 100000000
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2025-07-31",
+    "type": "Recurrent",
+    "vote_code": "R101",
+    "entity_name": "SAMPLE MINISTRY OF HEALTH",
+    "budget": 5000000000,
+    "cumulative_spend": 1000000000,
+    "monthly_spend": 200000000,
+    "absorption_rate": 20.0
+  },
+  {
+    "date": "2025-07-31",
+    "type": "Debt_Service_Payment",
+    "vote_code": "CFS050",
+    "entity_name": "PUBLIC DEBT SAMPLE",
+    "budget": 100000000000,
+    "cumulative_spend": 20000000000,
+    "monthly_spend": 5000000000,
+    "absorption_rate": 20.0
+  }
+]

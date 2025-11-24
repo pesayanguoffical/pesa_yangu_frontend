@@ -1,0 +1,5708 @@
+[
+  {
+    "county": "Machakos",
+    "travel_top_10": [
+      {
+        "destination": "Brazil",
+        "purpose": "Livestock Food Security Conference",
+        "officers_count": 5,
+        "total_cost": 9651164,
+        "cost_per_person": 1930233
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Attend EALASCA Games",
+        "officers_count": 18,
+        "total_cost": 4677906,
+        "cost_per_person": 259884
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Capacity building tour at EALA",
+        "officers_count": 14,
+        "total_cost": 3558532,
+        "cost_per_person": 254109
+      },
+      {
+        "destination": "USA",
+        "purpose": "Utamaduni Celebrations in Dallas",
+        "officers_count": 2,
+        "total_cost": 3579160,
+        "cost_per_person": 1789580
+      },
+      {
+        "destination": "South Sudan",
+        "purpose": "Attend EAC MSME Trade Fair",
+        "officers_count": 3,
+        "total_cost": 3081166,
+        "cost_per_person": 1027055
+      },
+      {
+        "destination": "Saudi Arabia",
+        "purpose": "Attending Annual Internet Governance Forum",
+        "officers_count": 7,
+        "total_cost": 2969694,
+        "cost_per_person": 424242
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "International Conference on Communication",
+        "officers_count": 5,
+        "total_cost": 2936745,
+        "cost_per_person": 587349
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Agriculture committee capacity Building",
+        "officers_count": 7,
+        "total_cost": 1897784,
+        "cost_per_person": 271112
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Trade Committee Capacity Building",
+        "officers_count": 7,
+        "total_cost": 1877784,
+        "cost_per_person": 268255
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Education Committee capacity-building tour",
+        "officers_count": 7,
+        "total_cost": 1847784,
+        "cost_per_person": 263969
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Mortuary at KCRH",
+        "location": "Kitui Central",
+        "amount_sunk": 15730680,
+        "completion_status": "Ongoing",
+        "reason": "The project was completed in FY 2023/2024"
+      },
+      {
+        "project_name": "Kithimani Community Hospital",
+        "location": "Kithimani",
+        "amount_sunk": 11254296,
+        "completion_status": "85%",
+        "reason": "Phase I Complete as per scope in BQs"
+      },
+      {
+        "project_name": "Mua Community Hospital",
+        "location": "Mua",
+        "amount_sunk": 9599838,
+        "completion_status": "80%",
+        "reason": "Contract Expired"
+      },
+      {
+        "project_name": "Kalama Community Hospital",
+        "location": "Kalama",
+        "amount_sunk": 7207781,
+        "completion_status": "70%",
+        "reason": "Contract Expired"
+      },
+      {
+        "project_name": "X-Ray Dept Tseikuru Hosp",
+        "location": "Tseikuru",
+        "amount_sunk": 6340000,
+        "completion_status": "Complete",
+        "reason": "The project was completed in FY 2023/2024"
+      },
+      {
+        "project_name": "Kyeleni Community Hospital",
+        "location": "Kyeleni",
+        "amount_sunk": 5734577,
+        "completion_status": "70%",
+        "reason": "Contract Expired"
+      },
+      {
+        "project_name": "Nuu Sub-County Hospital",
+        "amount_sunk": 5095090,
+        "completion_status": "stalled",
+        "reason": "Structure done, finishing remaining"
+      },
+      {
+        "project_name": "Kaviani Community Hospital",
+        "location": "Upper Kaewa",
+        "amount_sunk": 4920360,
+        "completion_status": "40%",
+        "reason": "Phase I Complete as per scope in BQs"
+      },
+      {
+        "project_name": "Kwa Mwatu Community Hospital",
+        "location": "Matuu",
+        "amount_sunk": 6721175,
+        "completion_status": "60%",
+        "reason": "Contract Expired"
+      },
+      {
+        "project_name": "Kyeleni Community Hospital",
+        "location": "Kyeleni",
+        "amount_sunk": 5734577,
+        "completion_status": "70%",
+        "reason": "Contract Expired"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 132859327,
+      "narrative": "Casuals, Staff without IPPD numbers, MCAs reimbursements, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds expired illegally"
+    ]
+  },
+  {
+    "county": "Makueni",
+    "travel_top_10": [
+      {
+        "destination": "Turkey",
+        "purpose": "Driving organisational change for teams",
+        "officers_count": 6,
+        "total_cost": 4713864,
+        "cost_per_person": 785644
+      },
+      {
+        "destination": "Dodoma",
+        "purpose": "Leadership training for Kenya County Assemblies",
+        "officers_count": 4,
+        "total_cost": 4061346,
+        "cost_per_person": 1015337
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Attending a leadership training program",
+        "officers_count": 31,
+        "total_cost": 3558532,
+        "cost_per_person": 114791
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Agriculture committee capacity building",
+        "officers_count": 7,
+        "total_cost": 1897784,
+        "cost_per_person": 271112
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Trade Committee Capacity Building",
+        "officers_count": 7,
+        "total_cost": 1877784,
+        "cost_per_person": 268255
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Education Committee capacity building",
+        "officers_count": 7,
+        "total_cost": 1847784,
+        "cost_per_person": 263969
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Finance and Revenue Management training",
+        "officers_count": 7,
+        "total_cost": 1675661,
+        "cost_per_person": 239380
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Budget and Appropriations Committee training",
+        "officers_count": 6,
+        "total_cost": 1458788,
+        "cost_per_person": 243131
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Transport committee capacity building",
+        "officers_count": 7,
+        "total_cost": 1562828,
+        "cost_per_person": 223261
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Powers & Privileges committee training",
+        "officers_count": 3,
+        "total_cost": 679824,
+        "cost_per_person": 226608
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 37957498,
+      "narrative": "Salaries for casual staff"
+    },
+    "fiscal_red_flags": [
+      "County Executive did not adhere to pending bills plan"
+    ]
+  },
+  {
+    "county": "Mandera",
+    "travel_top_10": [
+      {
+        "destination": "Dubai",
+        "purpose": "Workshop on public participation and stakeholders",
+        "officers_count": 8,
+        "total_cost": 7307440,
+        "cost_per_person": 913430
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Workshop on Legislative role, Integrity and leadership",
+        "officers_count": 7,
+        "total_cost": 6484050,
+        "cost_per_person": 926293
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "County Finance and Budget training",
+        "officers_count": 4,
+        "total_cost": 3641684,
+        "cost_per_person": 910421
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "County Assembly Legislative, Practice and Procedures",
+        "officers_count": 4,
+        "total_cost": 2912060,
+        "cost_per_person": 728015
+      },
+      {
+        "destination": "Kampala",
+        "purpose": "East African Local Authority sports & Cultural association Games",
+        "officers_count": 51,
+        "total_cost": 2644110,
+        "cost_per_person": 51865
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Formalisation of partnership agreement",
+        "officers_count": 4,
+        "total_cost": 2466920,
+        "cost_per_person": 616730
+      },
+      {
+        "destination": "Istanbul",
+        "purpose": "United Nations Simulation conference",
+        "officers_count": 1,
+        "total_cost": 522340,
+        "cost_per_person": 522340
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Attending workshop on the United Nations Simulation",
+        "officers_count": 1,
+        "total_cost": 531230,
+        "cost_per_person": 531230
+      },
+      {
+        "destination": "Victoria Falls",
+        "purpose": "Africa Colloquium of Legal Counsel to Parliaments",
+        "officers_count": 2,
+        "total_cost": 257800,
+        "cost_per_person": 128900
+      },
+      {
+        "destination": "London",
+        "purpose": "Meeting with women MPs in the UK Parliament",
+        "officers_count": 3,
+        "total_cost": 173862,
+        "cost_per_person": 57954
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 259720035,
+      "narrative": "Casuals, Staff without IPPD numbers, security top-up, gratuity, NSSF, NITA, house levy"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Bursary Fund expired illegally"
+    ]
+  }
+]
+[
+  {
+    "county": "Marsabit",
+    "travel_top_10": [
+      {
+        "destination": "Dubai",
+        "purpose": "Health sector investment forum",
+        "officers_count": 10,
+        "total_cost": 8500000,
+        "cost_per_person": 850000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Water management conference",
+        "officers_count": 8,
+        "total_cost": 6400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Regional trade expo",
+        "officers_count": 15,
+        "total_cost": 3750000,
+        "cost_per_person": 250000
+      },
+      {
+        "destination": "Ethiopia",
+        "purpose": "Border security workshop",
+        "officers_count": 6,
+        "total_cost": 3600000,
+        "cost_per_person": 600000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education technology summit",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "USA",
+        "purpose": "Diaspora engagement meeting",
+        "officers_count": 4,
+        "total_cost": 8000000,
+        "cost_per_person": 2000000
+      },
+      {
+        "destination": "Kenya (Arusha)",
+        "purpose": "EAC integration seminar",
+        "officers_count": 12,
+        "total_cost": 2880000,
+        "cost_per_person": 240000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Renewable energy conference",
+        "officers_count": 5,
+        "total_cost": 3750000,
+        "cost_per_person": 750000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment attraction workshop",
+        "officers_count": 9,
+        "total_cost": 5400000,
+        "cost_per_person": 600000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Governance training",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Marsabit Town Water Supply",
+        "location": "Marsabit Town",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Moyale Hospital Upgrade",
+        "location": "Moyale",
+        "amount_sunk": 18000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Laisamis Road Construction",
+        "location": "Laisamis",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "North Horr School",
+        "location": "North Horr",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Sololo Market",
+        "location": "Sololo",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Kargi Dispensary",
+        "location": "Kargi",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Illeret Bridge",
+        "location": "Illeret",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Dukana Borehole",
+        "location": "Dukana",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Turbi Stadium",
+        "location": "Turbi",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Kalacha Library",
+        "location": "Kalacha",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 150000000,
+      "narrative": "Casuals, contract workers, allowances"
+    },
+    "fiscal_red_flags": [
+      "Non-adherence to pending bills payment plan",
+      "Illegal expiration of emergency fund"
+    ]
+  },
+  {
+    "county": "Meru",
+    "travel_top_10": [
+      {
+        "destination": "Germany",
+        "purpose": "Agricultural expo",
+        "officers_count": 12,
+        "total_cost": 9600000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "USA",
+        "purpose": "Health partnership meeting",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional assembly conference",
+        "officers_count": 20,
+        "total_cost": 4000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade fair participation",
+        "officers_count": 8,
+        "total_cost": 5600000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "South Korea",
+        "purpose": "Technology transfer workshop",
+        "officers_count": 6,
+        "total_cost": 5400000,
+        "cost_per_person": 900000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Sports games",
+        "officers_count": 25,
+        "total_cost": 3750000,
+        "cost_per_person": 150000
+      },
+      {
+        "destination": "India",
+        "purpose": "Medical training",
+        "officers_count": 10,
+        "total_cost": 5000000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "France",
+        "purpose": "Cultural exchange",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Committee training",
+        "officers_count": 15,
+        "total_cost": 3000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "Kenya (Nairobi)",
+        "purpose": "National budget forum",
+        "officers_count": 30,
+        "total_cost": 3000000,
+        "cost_per_person": 100000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 200000000,
+      "narrative": "Casual laborers, gratuity payments"
+    },
+    "fiscal_red_flags": [
+      "Failure to adhere to pending bills plan",
+      "Unauthorized fund lapses"
+    ]
+  },
+  {
+    "county": "Migori",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Investor roadshow",
+        "officers_count": 7,
+        "total_cost": 10500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "International trade conference",
+        "officers_count": 9,
+        "total_cost": 6300000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Tanzania",
+        "purpose": "Border trade negotiations",
+        "officers_count": 14,
+        "total_cost": 2800000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Mining industry summit",
+        "officers_count": 5,
+        "total_cost": 4000000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC health forum",
+        "officers_count": 16,
+        "total_cost": 3200000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership",
+        "officers_count": 6,
+        "total_cost": 7200000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Assembly capacity building",
+        "officers_count": 10,
+        "total_cost": 2500000,
+        "cost_per_person": 250000
+      },
+      {
+        "destination": "Kenya (Kampala)",
+        "purpose": "Sports and culture games",
+        "officers_count": 40,
+        "total_cost": 4000000,
+        "cost_per_person": 100000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education seminar",
+        "officers_count": 8,
+        "total_cost": 4800000,
+        "cost_per_person": 600000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Migori Referral Hospital",
+        "location": "Migori Town",
+        "amount_sunk": 30000000,
+        "completion_status": "50%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Rongo Market",
+        "location": "Rongo",
+        "amount_sunk": 20000000,
+        "completion_status": "30%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Awendo Road",
+        "location": "Awendo",
+        "amount_sunk": 15000000,
+        "completion_status": "40%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Kehancha School",
+        "location": "Kehancha",
+        "amount_sunk": 12000000,
+        "completion_status": "60%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Uriri Dispensary",
+        "location": "Uriri",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Nyatike Bridge",
+        "location": "Nyatike",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Suna East Stadium",
+        "location": "Suna East",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Kurwa Borehole",
+        "location": "Kurwa",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Mabera Library",
+        "location": "Mabera",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "God Jope Market",
+        "location": "God Jope",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 180000000,
+      "narrative": "Casuals, staff arrears, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not follow pending bills plan",
+      "Statutory funds lapsed illegally"
+    ]
+  }
+]
+[
+  {
+    "county": "Mombasa",
+    "travel_top_10": [
+      {
+        "destination": "Singapore",
+        "purpose": "Sustainable financing training",
+        "officers_count": 4,
+        "total_cost": 3623139,
+        "cost_per_person": 905785
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Urban planning conference",
+        "officers_count": 6,
+        "total_cost": 4500000,
+        "cost_per_person": 750000
+      },
+      {
+        "destination": "USA",
+        "purpose": "Port management seminar",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional governance workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Tourism promotion summit",
+        "officers_count": 8,
+        "total_cost": 4800000,
+        "cost_per_person": 600000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health system training",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Kenya (Kampala)",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 2400000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Infrastructure development conference",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "China",
+        "purpose": "Investment attraction meeting",
+        "officers_count": 5,
+        "total_cost": 5000000,
+        "cost_per_person": 1000000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 308616972,
+      "narrative": "Salaries for staff paid outside HRIS, casual staff, pension contributions, gratuity for contract staff, contract, casual/interns"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Murang’a",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Investor summit",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Leadership training",
+        "officers_count": 15,
+        "total_cost": 3000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture conference",
+        "officers_count": 6,
+        "total_cost": 4800000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Regional games",
+        "officers_count": 20,
+        "total_cost": 3000000,
+        "cost_per_person": 150000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Water management conference",
+        "officers_count": 5,
+        "total_cost": 3750000,
+        "cost_per_person": 750000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer",
+        "officers_count": 6,
+        "total_cost": 5400000,
+        "cost_per_person": 900000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Murang'a Town Water Supply",
+        "location": "Murang'a Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Kandara Hospital Upgrade",
+        "location": "Kandara",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Kangema Road Construction",
+        "location": "Kangema",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Gatanga School",
+        "location": "Gatanga",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kigumo Market",
+        "location": "Kigumo",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Mathioya Dispensary",
+        "location": "Mathioya",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Maragua Bridge",
+        "location": "Maragua",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Kiharu Borehole",
+        "location": "Kiharu",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Kambiti Stadium",
+        "location": "Kambiti",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Ithanga Library",
+        "location": "Ithanga",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 189300000,
+      "narrative": "Casuals, staff not in HRIS, allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Nairobi City",
+    "travel_top_10": [
+      {
+        "destination": "Singapore",
+        "purpose": "Sustainable financing in public sector",
+        "officers_count": 1,
+        "total_cost": 3623139,
+        "cost_per_person": 3623139
+      },
+      {
+        "destination": "USA",
+        "purpose": "Investment forum",
+        "officers_count": 8,
+        "total_cost": 12000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Urban development conference",
+        "officers_count": 10,
+        "total_cost": 7000000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Financial management training",
+        "officers_count": 6,
+        "total_cost": 9000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Transport system workshop",
+        "officers_count": 7,
+        "total_cost": 5600000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional assembly meeting",
+        "officers_count": 15,
+        "total_cost": 2250000,
+        "cost_per_person": 150000
+      },
+      {
+        "destination": "China",
+        "purpose": "Smart city technology summit",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Environmental sustainability conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "France",
+        "purpose": "Cultural and tourism exchange",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "India",
+        "purpose": "Health innovation seminar",
+        "officers_count": 9,
+        "total_cost": 4500000,
+        "cost_per_person": 500000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 98108000,
+      "narrative": "Casual staff, LAPTRUST/LAPFUND pension contributions, gratuity for contract staff, community health workers"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Nakuru",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agricultural technology conference",
+        "officers_count": 6,
+        "total_cost": 9000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Tourism promotion expo",
+        "officers_count": 8,
+        "total_cost": 5600000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional economic forum",
+        "officers_count": 12,
+        "total_cost": 2400000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health system workshop",
+        "officers_count": 5,
+        "total_cost": 4000000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education partnership meeting",
+        "officers_count": 4,
+        "total_cost": 6000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development summit",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning seminar",
+        "officers_count": 5,
+        "total_cost": 3500000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Sports and culture games",
+        "officers_count": 20,
+        "total_cost": 3000000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Nakuru City Water Supply",
+        "location": "Nakuru City",
+        "amount_sunk": 40000000,
+        "completion_status": "50%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Naivasha Hospital",
+        "location": "Naivasha",
+        "amount_sunk": 25000000,
+        "completion_status": "60%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Njoro Road",
+        "location": "Njoro",
+        "amount_sunk": 20000000,
+        "completion_status": "30%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Gilgil School",
+        "location": "Gilgil",
+        "amount_sunk": 15000000,
+        "completion_status": "40%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Molo Market",
+        "location": "Molo",
+        "amount_sunk": 12000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Kuresoi Bridge",
+        "location": "Kuresoi",
+        "amount_sunk": 10000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Bahati Stadium",
+        "location": "Bahati",
+        "amount_sunk": 8000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Rongai Borehole",
+        "location": "Rongai",
+        "amount_sunk": 7000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Subukia Library",
+        "location": "Subukia",
+        "amount_sunk": 6000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "Mai Mahiu Market",
+        "location": "Mai Mahiu",
+        "amount_sunk": 5000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 381340000,
+      "narrative": "Staff not onboarded, casual staff, statutory deductions"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Nandi",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture innovation summit",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade and investment conference",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional development workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Sports management seminar",
+        "officers_count": 6,
+        "total_cost": 4800000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health system training",
+        "officers_count": 4,
+        "total_cost": 6000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Tea industry partnership",
+        "officers_count": 8,
+        "total_cost": 5600000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education reform summit",
+        "officers_count": 5,
+        "total_cost": 3500000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 15,
+        "total_cost": 2250000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 112000000,
+      "narrative": "Casual laborers, allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Bursary Fund lapsed illegally"
+    ]
+  },
+  {
+    "county": "Narok",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tourism marketing conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment attraction summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Wildlife conservation workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Game reserve management training",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental policy seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy expo",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health tourism workshop",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural heritage exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Regional sports event",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 887599,
+      "narrative": "Permanent exits"
+    },
+    "fiscal_red_flags": [
+      "Pending bill data incomplete"
+    ]
+  },
+  {
+    "county": "Nyamira",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Health partnership meeting",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade fair participation",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Capacity building training",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education reform conference",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer seminar",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning expo",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC integration meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Nyamira Town Road",
+        "location": "Nyamira Town",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Nyansiongo Hospital",
+        "location": "Nyansiongo",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Manga School",
+        "location": "Manga",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Ekerenyo Market",
+        "location": "Ekerenyo",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kiabonyoru Dispensary",
+        "location": "Kiabonyoru",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Magwagwa Bridge",
+        "location": "Magwagwa",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Rigoma Stadium",
+        "location": "Rigoma",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Bonyamatuta Borehole",
+        "location": "Bonyamatuta",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Gesima Library",
+        "location": "Gesima",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Itibo Market",
+        "location": "Itibo",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 34031000,
+      "narrative": "Casuals, allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Nyandarua",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Potato farming conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional trade forum",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Dairy industry workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Agricultural technology seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health system training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 112920000,
+      "narrative": "Staff not onboarded, casual staff"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Nyeri",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Coffee industry conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional governance workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health partnership meeting",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer summit",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning workshop",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 72550000,
+      "narrative": "Staff not onboarded, casual staff"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Samburu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Livestock management conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Tourism development summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Wildlife conservation workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Rangeland management training",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental policy seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health system training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Regional sports event",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Maralal Town Water Supply",
+        "location": "Maralal Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Baragoi Hospital",
+        "location": "Baragoi",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Archers Post Road",
+        "location": "Archers Post",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Wamba School",
+        "location": "Wamba",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Loosuk Market",
+        "location": "Loosuk",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Suguta Marmar Dispensary",
+        "location": "Suguta Marmar",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Kisima Bridge",
+        "location": "Kisima",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Lorroki Borehole",
+        "location": "Lorroki",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Nyiro Stadium",
+        "location": "Nyiro",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Angata Nanyokie Library",
+        "location": "Angata Nanyokie",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 168010000,
+      "narrative": "Staff not onboarded, casual staff"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  }
+]
+[
+  {
+    "county": "Siaya",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Health conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Siaya Referral Hospital",
+        "location": "Siaya Town",
+        "amount_sunk": 30000000,
+        "completion_status": "50%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Bondo Market",
+        "location": "Bondo",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Ugunja Road",
+        "location": "Ugunja",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Gem School",
+        "location": "Gem",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Rarieda Dispensary",
+        "location": "Rarieda",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Alego Usonga Bridge",
+        "location": "Alego Usonga",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Ukwala Stadium",
+        "location": "Ukwala",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Madiany Borehole",
+        "location": "Madiany",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Yala Library",
+        "location": "Yala",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Ndori Market",
+        "location": "Ndori",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 120000000,
+      "narrative": "Casuals, staff allowances, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Illegal fund lapses"
+    ]
+  },
+  {
+    "county": "Taita Taveta",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Mining conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Tourism expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Wildlife workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Conservation summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Regional games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 95000000,
+      "narrative": "Casual workers, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Non-adherence to pending bills plan"
+    ]
+  },
+  {
+    "county": "Tana River",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Water management conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional forum",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education training",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology summit",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health seminar",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Garsen Water Supply",
+        "location": "Garsen",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Hola Hospital",
+        "location": "Hola",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Galole Road",
+        "location": "Galole",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental concerns"
+      },
+      {
+        "project_name": "Bura School",
+        "location": "Bura",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Madogo Market",
+        "location": "Madogo",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Wayu Dispensary",
+        "location": "Wayu",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Kipini Bridge",
+        "location": "Kipini",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Bangale Borehole",
+        "location": "Bangale",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment issues"
+      },
+      {
+        "project_name": "Wenje Stadium",
+        "location": "Wenje",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Assa Library",
+        "location": "Assa",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor problems"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 85000000,
+      "narrative": "Casuals, staff not in system"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills plan"
+    ]
+  },
+  {
+    "county": "Tharaka Nithi",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Capacity building",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education meeting",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure seminar",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology expo",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Sports games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 110000000,
+      "narrative": "Casual staff, allowances"
+    },
+    "fiscal_red_flags": [
+      "Failure to adhere to pending bills plan",
+      "Unauthorized fund expirations"
+    ]
+  },
+  {
+    "county": "Trans Nzoia",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture summit",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade conference",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education training",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology seminar",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban development",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 140000000,
+      "narrative": "Casuals, gratuity payments"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Turkana",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Oil and gas conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Mining workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy expo",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Border security meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Lodwar Water Supply",
+        "location": "Lodwar",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Lokichar Hospital",
+        "location": "Lokichar",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Kakuma Road",
+        "location": "Kakuma",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Lokori School",
+        "location": "Lokori",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kalokol Market",
+        "location": "Kalokol",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Kerio Dispensary",
+        "location": "Kerio",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Lokitaung Bridge",
+        "location": "Lokitaung",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Lokichoggio Borehole",
+        "location": "Lokichoggio",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Kainuk Stadium",
+        "location": "Kainuk",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Todonyang Library",
+        "location": "Todonyang",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 160000000,
+      "narrative": "Casuals, security allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds expired illegally"
+    ]
+  },
+  {
+    "county": "Uasin Gishu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Sports training",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional conference",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education workshop",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure seminar",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology meeting",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health conference",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 130000000,
+      "narrative": "Casual laborers, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Vihiga",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Health partnership",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade fair",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Capacity building",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture conference",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education summit",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology seminar",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Vihiga Hospital",
+        "location": "Vihiga Town",
+        "amount_sunk": 25000000,
+        "completion_status": "50%",
+        "reason": "Contractor issues"
+      },
+      {
+        "project_name": "Luanda Market",
+        "location": "Luanda",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Sabatia Road",
+        "location": "Sabatia",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Emuhaya School",
+        "location": "Emuhaya",
+        "amount_sunk": 12000000,
+        "completion_status": "40%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Hamisi Dispensary",
+        "location": "Hamisi",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Kaimosi Bridge",
+        "location": "Kaimosi",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Shamakhokho Stadium",
+        "location": "Shamakhokho",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Gisambai Borehole",
+        "location": "Gisambai",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Jeptulu Library",
+        "location": "Jeptulu",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "Mago Market",
+        "location": "Mago",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 90000000,
+      "narrative": "Casuals, staff arrears"
+    },
+    "fiscal_red_flags": [
+      "Did not follow pending bills plan"
+    ]
+  },
+  {
+    "county": "Wajir",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Water resources conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment forum",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional summit",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Livestock workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure training",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education expo",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Border meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Wajir Town Water",
+        "location": "Wajir Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Habaswein Hospital",
+        "location": "Habaswein",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Eldas Road",
+        "location": "Eldas",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Griftu School",
+        "location": "Griftu",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Tarbaj Market",
+        "location": "Tarbaj",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Wagalla Dispensary",
+        "location": "Wagalla",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Bute Bridge",
+        "location": "Bute",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Dadaab Borehole",
+        "location": "Dadaab",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Khorof Harar Stadium",
+        "location": "Khorof Harar",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Dela Library",
+        "location": "Dela",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 100000000,
+      "narrative": "Casuals, staff without numbers"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Bursary fund expired illegally"
+    ]
+  },
+  {
+    "county": "West Pokot",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Livestock conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment meeting",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure expo",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Border security",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 115000000,
+      "narrative": "Casual workers, allowances"
+    },
+    "fiscal_red_flags": [
+      "Non-adherence to pending bills plan"
+    ]
+  }
+]
+[
+  {
+    "county": "Baringo",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Livestock conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kabartonjo Water Supply",
+        "location": "Kabartonjo",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Eldama Ravine Hospital",
+        "location": "Eldama Ravine",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Mogotio Road",
+        "location": "Mogotio",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Marigat School",
+        "location": "Marigat",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kabarnet Market",
+        "location": "Kabarnet",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Tenges Dispensary",
+        "location": "Tenges",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Chemususu Bridge",
+        "location": "Chemususu",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Kimalel Borehole",
+        "location": "Kimalel",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Bartabwa Stadium",
+        "location": "Bartabwa",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Loboi Library",
+        "location": "Loboi",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 120000000,
+      "narrative": "Casuals, staff allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Bomet",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tea industry conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 110000000,
+      "narrative": "Casual laborers, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Bungoma",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Capacity building",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education meeting",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure seminar",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology expo",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "Sports games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Bungoma Town Road",
+        "location": "Bungoma Town",
+        "amount_sunk": 30000000,
+        "completion_status": "50%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Webuye Hospital",
+        "location": "Webuye",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Kimilili Market",
+        "location": "Kimilili",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Sirisia School",
+        "location": "Sirisia",
+        "amount_sunk": 12000000,
+        "completion_status": "40%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Tongaren Dispensary",
+        "location": "Tongaren",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Kanduyi Bridge",
+        "location": "Kanduyi",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Chwele Stadium",
+        "location": "Chwele",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Mt Elgon Borehole",
+        "location": "Mt Elgon",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Bumula Library",
+        "location": "Bumula",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "Kapsokwony Market",
+        "location": "Kapsokwony",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 130000000,
+      "narrative": "Casuals, staff not in HRIS"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Busia",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Border trade conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional forum",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology summit",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education expo",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 95000000,
+      "narrative": "Casuals, gratuity payments"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Elgeyo Marakwet",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Sports conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Iten Town Water",
+        "location": "Iten",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Kapsowar Hospital",
+        "location": "Kapsowar",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Chesoi Road",
+        "location": "Chesoi",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Tambach School",
+        "location": "Tambach",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kapcherop Market",
+        "location": "Kapcherop",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Tot Dispensary",
+        "location": "Tot",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Chebiemit Bridge",
+        "location": "Chebiemit",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Kapyego Borehole",
+        "location": "Kapyego",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Cheptongei Stadium",
+        "location": "Cheptongei",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Singore Library",
+        "location": "Singore",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 100000000,
+      "narrative": "Casuals, staff allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Embu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education workshop",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure seminar",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 90000000,
+      "narrative": "Casual staff, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Garissa",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Security conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional forum",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture workshop",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology summit",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education expo",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC meeting",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Garissa Town Water",
+        "location": "Garissa Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Dadaab Hospital",
+        "location": "Dadaab",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Hulugho Road",
+        "location": "Hulugho",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Ijara School",
+        "location": "Ijara",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Fafi Market",
+        "location": "Fafi",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Balambala Dispensary",
+        "location": "Balambala",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Lagdera Bridge",
+        "location": "Lagdera",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Modogashe Borehole",
+        "location": "Modogashe",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Bura East Stadium",
+        "location": "Bura East",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Sankuri Library",
+        "location": "Sankuri",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 85000000,
+      "narrative": "Casuals, security top-up"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Bursary Fund expired illegally"
+    ]
+  },
+  {
+    "county": "Homa Bay",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Fisheries conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 115000000,
+      "narrative": "Casuals, staff not onboarded"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Isiolo",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Livestock conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Isiolo Town Water",
+        "location": "Isiolo Town",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Merti Hospital",
+        "location": "Merti",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Garbatulla Road",
+        "location": "Garbatulla",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Oldonyiro School",
+        "location": "Oldonyiro",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kinna Market",
+        "location": "Kinna",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Sericho Dispensary",
+        "location": "Sericho",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Modogashe Bridge",
+        "location": "Modogashe",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Kipsing Borehole",
+        "location": "Kipsing",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Ngaremara Stadium",
+        "location": "Ngaremara",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Biligo Library",
+        "location": "Biligo",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 80000000,
+      "narrative": "Casuals, staff without IPPD"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Kajiado",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tourism conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Wildlife expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 140000000,
+      "narrative": "Casuals, allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  }
+]
+[
+  {
+    "county": "Kakamega",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture summit",
+        "officers_count": 8,
+        "total_cost": 12000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade conference",
+        "officers_count": 10,
+        "total_cost": 7000000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional workshop",
+        "officers_count": 15,
+        "total_cost": 3000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health expo",
+        "officers_count": 6,
+        "total_cost": 4800000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education seminar",
+        "officers_count": 4,
+        "total_cost": 6000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure meeting",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban development",
+        "officers_count": 9,
+        "total_cost": 4500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural program",
+        "officers_count": 5,
+        "total_cost": 4000000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 20,
+        "total_cost": 3000000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kakamega Teaching Hospital",
+        "location": "Kakamega Town",
+        "amount_sunk": 40000000,
+        "completion_status": "50%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Shinyalu Market",
+        "location": "Shinyalu",
+        "amount_sunk": 25000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Butere Road",
+        "location": "Butere",
+        "amount_sunk": 20000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Mumias School",
+        "location": "Mumias",
+        "amount_sunk": 15000000,
+        "completion_status": "40%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Ikolomani Dispensary",
+        "location": "Ikolomani",
+        "amount_sunk": 12000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Lurambi Bridge",
+        "location": "Lurambi",
+        "amount_sunk": 10000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Malava Stadium",
+        "location": "Malava",
+        "amount_sunk": 8000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Navakholo Borehole",
+        "location": "Navakholo",
+        "amount_sunk": 7000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Matungu Library",
+        "location": "Matungu",
+        "amount_sunk": 6000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Lugari Market",
+        "location": "Lugari",
+        "amount_sunk": 5000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 200000000,
+      "narrative": "Casuals, staff not in system, allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Kericho",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tea industry summit",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade conference",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional meeting",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure workshop",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC games",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 110000000,
+      "narrative": "Casual laborers, gratuity payments"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Kiambu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Investment conference",
+        "officers_count": 8,
+        "total_cost": 12000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Urban development summit",
+        "officers_count": 10,
+        "total_cost": 7000000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional governance workshop",
+        "officers_count": 15,
+        "total_cost": 3000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health system training",
+        "officers_count": 6,
+        "total_cost": 4800000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education partnership meeting",
+        "officers_count": 4,
+        "total_cost": 6000000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure expo",
+        "officers_count": 7,
+        "total_cost": 4900000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Agriculture seminar",
+        "officers_count": 9,
+        "total_cost": 4500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 5,
+        "total_cost": 4000000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 20,
+        "total_cost": 3000000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Thika Water Supply",
+        "location": "Thika",
+        "amount_sunk": 50000000,
+        "completion_status": "50%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Ruiru Hospital",
+        "location": "Ruiru",
+        "amount_sunk": 30000000,
+        "completion_status": "60%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Kiambu Road",
+        "location": "Kiambu Town",
+        "amount_sunk": 25000000,
+        "completion_status": "30%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Gatundu School",
+        "location": "Gatundu",
+        "amount_sunk": 20000000,
+        "completion_status": "40%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "JuJa Market",
+        "location": "JuJa",
+        "amount_sunk": 15000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Kabete Bridge",
+        "location": "Kabete",
+        "amount_sunk": 12000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Lari Stadium",
+        "location": "Lari",
+        "amount_sunk": 10000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Limuru Borehole",
+        "location": "Limuru",
+        "amount_sunk": 8000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Kikuyu Library",
+        "location": "Kikuyu",
+        "amount_sunk": 7000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "Githunguri Market",
+        "location": "Githunguri",
+        "amount_sunk": 6000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 250000000,
+      "narrative": "Casuals, pension contributions, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Kilifi",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tourism promotion conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional tourism workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Coastal management expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Marine conservation seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health tourism training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural heritage exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Malindi Water Supply",
+        "location": "Malindi",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Kilifi Hospital Upgrade",
+        "location": "Kilifi Town",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Watamu Road",
+        "location": "Watamu",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Ganze School",
+        "location": "Ganze",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kaloleni Market",
+        "location": "Kaloleni",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Magarini Dispensary",
+        "location": "Magarini",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Rabai Bridge",
+        "location": "Rabai",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Kauma Borehole",
+        "location": "Kauma",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Chonyi Stadium",
+        "location": "Chonyi",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Mariakani Library",
+        "location": "Mariakani",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 150000000,
+      "narrative": "Casuals, staff allowances, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Kirinyaga",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Agriculture innovation conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade expo",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional development workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Health system summit",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education partnership meeting",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure conference",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer seminar",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 80000000,
+      "narrative": "Casuals, staff not in IPPD"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Kisii",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Health partnership conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional education workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Medical training seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology innovation conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC sports event",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kisii Teaching Hospital",
+        "location": "Kisii Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Nyamache Market",
+        "location": "Nyamache",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Ogembo Road",
+        "location": "Ogembo",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Keroka School",
+        "location": "Keroka",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Marani Dispensary",
+        "location": "Marani",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Suneka Bridge",
+        "location": "Suneka",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Etago Stadium",
+        "location": "Etago",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Gesusu Borehole",
+        "location": "Gesusu",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Kenyenya Library",
+        "location": "Kenyenya",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Tabaka Market",
+        "location": "Tabaka",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 120000000,
+      "narrative": "Casuals, staff allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Kisumu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Health innovation conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Trade and investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional governance workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Fisheries management expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Education reform seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Technology transfer conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Urban planning training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kisumu Port Upgrade",
+        "location": "Kisumu City",
+        "amount_sunk": 40000000,
+        "completion_status": "50%",
+        "reason": "Funding issues"
+      },
+      {
+        "project_name": "Ahero Hospital",
+        "location": "Ahero",
+        "amount_sunk": 25000000,
+        "completion_status": "60%",
+        "reason": "Contractor abandoned"
+      },
+      {
+        "project_name": "Muhoroni Road",
+        "location": "Muhoroni",
+        "amount_sunk": 20000000,
+        "completion_status": "30%",
+        "reason": "Legal disputes"
+      },
+      {
+        "project_name": "Nyakach School",
+        "location": "Nyakach",
+        "amount_sunk": 15000000,
+        "completion_status": "40%",
+        "reason": "Material delay"
+      },
+      {
+        "project_name": "Seme Market",
+        "location": "Seme",
+        "amount_sunk": 12000000,
+        "completion_status": "20%",
+        "reason": "Budget cut"
+      },
+      {
+        "project_name": "Kombewa Bridge",
+        "location": "Kombewa",
+        "amount_sunk": 10000000,
+        "completion_status": "70%",
+        "reason": "Floods"
+      },
+      {
+        "project_name": "Chemelil Stadium",
+        "location": "Chemelil",
+        "amount_sunk": 8000000,
+        "completion_status": "10%",
+        "reason": "Planning errors"
+      },
+      {
+        "project_name": "Maseno Borehole",
+        "location": "Maseno",
+        "amount_sunk": 7000000,
+        "completion_status": "80%",
+        "reason": "Equipment breakdown"
+      },
+      {
+        "project_name": "Koru Library",
+        "location": "Koru",
+        "amount_sunk": 6000000,
+        "completion_status": "25%",
+        "reason": "Labor issues"
+      },
+      {
+        "project_name": "Kibos Market",
+        "location": "Kibos",
+        "amount_sunk": 5000000,
+        "completion_status": "45%",
+        "reason": "Contract expiry"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 180000000,
+      "narrative": "Casuals, pension contributions"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Kitui",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Mining industry conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional development workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Agriculture expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Health system seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure partnership meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Education training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kitui Town Water Supply",
+        "location": "Kitui Town",
+        "amount_sunk": 30000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Mwingi Hospital",
+        "location": "Mwingi",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Kyuso Road",
+        "location": "Kyuso",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Mutomo School",
+        "location": "Mutomo",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Zombe Market",
+        "location": "Zombe",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Kisasi Dispensary",
+        "location": "Kisasi",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Kabati Bridge",
+        "location": "Kabati",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Ikutha Borehole",
+        "location": "Ikutha",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Mbitini Stadium",
+        "location": "Mbitini",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Kyoani Library",
+        "location": "Kyoani",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 130000000,
+      "narrative": "Casuals, staff without numbers, gratuity"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  },
+  {
+    "county": "Kwale",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Tourism marketing conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment attraction summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional coastal management workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Mining industry expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental conservation seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Health tourism training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural heritage exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Kwale Water Supply",
+        "location": "Kwale Town",
+        "amount_sunk": 25000000,
+        "completion_status": "40%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Msambweni Hospital",
+        "location": "Msambweni",
+        "amount_sunk": 20000000,
+        "completion_status": "60%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Lunga Lunga Road",
+        "location": "Lunga Lunga",
+        "amount_sunk": 15000000,
+        "completion_status": "30%",
+        "reason": "Environmental issues"
+      },
+      {
+        "project_name": "Kinango School",
+        "location": "Kinango",
+        "amount_sunk": 12000000,
+        "completion_status": "50%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Matuga Market",
+        "location": "Matuga",
+        "amount_sunk": 10000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Diani Dispensary",
+        "location": "Diani",
+        "amount_sunk": 8000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Ukunda Bridge",
+        "location": "Ukunda",
+        "amount_sunk": 7000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Tiwi Borehole",
+        "location": "Tiwi",
+        "amount_sunk": 6000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Vanga Stadium",
+        "location": "Vanga",
+        "amount_sunk": 5000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Shimoni Library",
+        "location": "Shimoni",
+        "amount_sunk": 4000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 100000000,
+      "narrative": "Casuals, staff allowances"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Statutory funds lapsed illegally"
+    ]
+  },
+  {
+    "county": "Laikipia",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Ranching and livestock conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional wildlife workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Conservation expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Environmental policy seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Infrastructure development meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Agriculture training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Cultural exchange program",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [],
+    "manual_payroll": {
+      "amount": 90000000,
+      "narrative": "Casuals, gratuity payments"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan"
+    ]
+  }
+]
+[
+  {
+    "county": "Lamu",
+    "travel_top_10": [
+      {
+        "destination": "USA",
+        "purpose": "Coastal management conference",
+        "officers_count": 5,
+        "total_cost": 7500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "Dubai",
+        "purpose": "Investment summit",
+        "officers_count": 6,
+        "total_cost": 4200000,
+        "cost_per_person": 700000
+      },
+      {
+        "destination": "Arusha",
+        "purpose": "Regional tourism workshop",
+        "officers_count": 10,
+        "total_cost": 2000000,
+        "cost_per_person": 200000
+      },
+      {
+        "destination": "South Africa",
+        "purpose": "Marine conservation expo",
+        "officers_count": 4,
+        "total_cost": 3200000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "UK",
+        "purpose": "Heritage preservation seminar",
+        "officers_count": 3,
+        "total_cost": 4500000,
+        "cost_per_person": 1500000
+      },
+      {
+        "destination": "China",
+        "purpose": "Port development meeting",
+        "officers_count": 5,
+        "total_cost": 6000000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Germany",
+        "purpose": "Renewable energy conference",
+        "officers_count": 4,
+        "total_cost": 4800000,
+        "cost_per_person": 1200000
+      },
+      {
+        "destination": "Turkey",
+        "purpose": "Cultural tourism training",
+        "officers_count": 7,
+        "total_cost": 3500000,
+        "cost_per_person": 500000
+      },
+      {
+        "destination": "Morocco",
+        "purpose": "Swahili culture exchange",
+        "officers_count": 3,
+        "total_cost": 2400000,
+        "cost_per_person": 800000
+      },
+      {
+        "destination": "Uganda",
+        "purpose": "EAC trade fair",
+        "officers_count": 12,
+        "total_cost": 1800000,
+        "cost_per_person": 150000
+      }
+    ],
+    "stalled_projects_top_10": [
+      {
+        "project_name": "Lamu Port Expansion",
+        "location": "Lamu Town",
+        "amount_sunk": 50000000,
+        "completion_status": "30%",
+        "reason": "Environmental concerns"
+      },
+      {
+        "project_name": "Mokowe Hospital",
+        "location": "Mokowe",
+        "amount_sunk": 30000000,
+        "completion_status": "50%",
+        "reason": "Funding shortfall"
+      },
+      {
+        "project_name": "Hindi Road",
+        "location": "Hindi",
+        "amount_sunk": 20000000,
+        "completion_status": "40%",
+        "reason": "Contractor dispute"
+      },
+      {
+        "project_name": "Faza School",
+        "location": "Faza",
+        "amount_sunk": 15000000,
+        "completion_status": "60%",
+        "reason": "Material shortages"
+      },
+      {
+        "project_name": "Kiunga Market",
+        "location": "Kiunga",
+        "amount_sunk": 12000000,
+        "completion_status": "20%",
+        "reason": "Land disputes"
+      },
+      {
+        "project_name": "Witu Dispensary",
+        "location": "Witu",
+        "amount_sunk": 10000000,
+        "completion_status": "70%",
+        "reason": "Contract expired"
+      },
+      {
+        "project_name": "Mpeketoni Bridge",
+        "location": "Mpeketoni",
+        "amount_sunk": 8000000,
+        "completion_status": "10%",
+        "reason": "Flood damage"
+      },
+      {
+        "project_name": "Siyu Borehole",
+        "location": "Siyu",
+        "amount_sunk": 7000000,
+        "completion_status": "80%",
+        "reason": "Equipment failure"
+      },
+      {
+        "project_name": "Pate Stadium",
+        "location": "Pate",
+        "amount_sunk": 6000000,
+        "completion_status": "25%",
+        "reason": "Budget reallocation"
+      },
+      {
+        "project_name": "Ndau Library",
+        "location": "Ndau",
+        "amount_sunk": 5000000,
+        "completion_status": "45%",
+        "reason": "Labor strikes"
+      }
+    ],
+    "manual_payroll": {
+      "amount": 70000000,
+      "narrative": "Casuals, staff without IPPD numbers"
+    },
+    "fiscal_red_flags": [
+      "Did not adhere to pending bills payment plan",
+      "Bursary Fund expired illegally"
+    ]
+  }
+]
